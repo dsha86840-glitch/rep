@@ -1,0 +1,5 @@
+fruits=("banana","orange","mango")
+y=list(fruits)
+y.append("kiwi")
+fruits=tuple(y)
+print(y)
